@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "skills": {
+    "arize-ai-provider-integration": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "433117f5fef360adff235d1bea360813056967b13ae163108175c080e42235a0"
+    },
+    "arize-annotation": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "09ca7a8a1f898af823740f38d158bd0b4f99568f294fa41bcf6c4d2239540f0f"
+    },
+    "arize-dataset": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "93c38ebd8e624ef4b5e0761eb09cd8e33dc2442841cb2593347c6cc34bfc07e1"
+    },
+    "arize-evaluator": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "e774c5cc120496f8f548660c2d022d90a13f5ebc6593da9aaa78ca7dca0672af"
+    },
+    "arize-experiment": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "ef530706a0277f8d1ff2e71c29c16c80a8417ed72d590e3385626242b93f79ac"
+    },
+    "arize-instrumentation": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "29789ed4aa3c1780aa868ecc63aeb9aa047b77dec9aeb4c285bf38721171d00f"
+    },
+    "arize-link": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "bf8ffe08f0cdf180527767341928b3d67458639e7251c646c22f169453f8478f"
+    },
+    "arize-prompt-optimization": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "5bfa671b0296ed97cfb93920848e14d8eb14bc49c45231a53f95d3eb8b3deae8"
+    },
+    "arize-trace": {
+      "source": "Arize-ai/arize-skills",
+      "sourceType": "github",
+      "computedHash": "741cdf16eed3b58fa0f5a26adba32c7ae851129a95eb1bb35fb16942e6e99d18"
+    }
+  }
+}

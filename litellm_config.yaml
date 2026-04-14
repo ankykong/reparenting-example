@@ -1,0 +1,34 @@
+# LiteLLM Proxy configuration
+#
+# Architecture:
+#   A2A Client / OpenAI Client
+#         |
+#         v
+#    LiteLLM Proxy (this config)
+#    - auth via LiteLLM key
+#    - agent registry
+#    - permissions by key/team
+#    - logging / spend / latency
+#         |
+#         v
+#   Registered downstream agent (LangGraph on port 10001)
+
+model_list:
+  # Direct LLM access (for the downstream agent to call back through the proxy)
+  - model_name: gpt-4o-mini
+    litellm_params:
+      model: openai/gpt-4o-mini
+
+  # LangGraph agent accessible via langgraph/ prefix
+  - model_name: langgraph-research-agent
+    litellm_params:
+      model: langgraph/agent
+      api_base: http://localhost:2024
+
+general_settings:
+  master_key: "sk-litellm-master-key"
+
+litellm_settings:
+  drop_params: true
+  set_verbose: true
+  num_retries: 2
